@@ -1,4 +1,4 @@
-<!-- last_updated: 2026-11-14 -->
+<!-- last_updated: 2026-11-22 -->
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
@@ -8,13 +8,14 @@
 <h1 align="center">Plain JSON</h1>
 
 <p align="center">
-  A read-only viewer for exploring JSON, JSONL, and JSONC files on Android and
-  Windows.
+  A read-only viewer for exploring JSON, JSONL, and JSONC files on Android,
+  iPhone, and iPad.
 </p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-blue" alt="License: Proprietary"></a>
   <a href="#download"><img src="https://img.shields.io/badge/platform-Android-3DDC84" alt="Platform: Android"></a>
+  <a href="#download"><img src="https://img.shields.io/badge/platform-iOS-555555" alt="Platform: iOS"></a>
   <a href="docs/USER_MANUAL.md#windows"><img src="https://img.shields.io/badge/platform-Windows-0078D4" alt="Platform: Windows"></a>
 </p>
 
@@ -30,8 +31,10 @@
 ## About
 
 **Development status:** The Android app is available on
-[Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson).
-The Windows version is still in development and has no public download yet.
+[Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson),
+and the iPhone and iPad app, version 0.1.0, is available on the
+[App Store](https://apps.apple.com/app/id6837601261). The Windows version is
+still in development and has no public download yet.
 
 Plain JSON helps you inspect structured documents and line-oriented logs
 without the risk of changing them. Browse nested values as a tree alongside
@@ -51,11 +54,13 @@ them, and there is no account to create and no advertising.
 - Search the displayed text.
 - Reload a file after changing it elsewhere; the previous document stays open
   if the new load fails.
-- Open `.jsonc` files with comments and trailing commas, free on Android.
+- Open `.jsonc` files with comments and trailing commas, free on Android and
+  iOS.
 - Preview the first 50 records of `.jsonl` and `.ndjson` files for free.
 
-Paid, on Android (released): a one-time $9.99 Google Play purchase with no
-subscription adds full access.
+Paid, on Android and iOS (released): a one-time purchase with no subscription
+adds full access. It costs $9.99 on Google Play, and Full Access costs $9.99
+(US) as an In-App Purchase on the App Store.
 
 - Open whole `.jsonl` and `.ndjson` files of any size.
 - Open `.json` and `.jsonc` files over 20 MiB.
@@ -84,11 +89,21 @@ of those formats.
 | Platform | Download | Notes |
 | --- | --- | --- |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson) | Free, with an optional in-app purchase. |
+| iPhone and iPad | [App Store](https://apps.apple.com/app/id6837601261) | Free, with an optional In-App Purchase. Version 0.1.0. Requires iOS 26.0 or later. |
 
 ## User Manual
 
 See the [User Manual](docs/USER_MANUAL.md) for installation, usage, supported
 formats, licensing, limits, and troubleshooting.
+
+## Feedback
+
+Send bug reports and feature requests to
+[support@plaintxtoffice.com](mailto:support@plaintxtoffice.com) or through the
+[contact page](https://plaintxtoffice.com/contact/). You can also send them from
+the app: choose **Menu → Send feedback…** on Android, or
+**More → Send Feedback** on iPhone and iPad. See
+[Send feedback](docs/USER_MANUAL.md#send-feedback) in the user manual.
 
 ## License
 

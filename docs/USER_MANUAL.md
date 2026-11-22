@@ -10,8 +10,9 @@ product_versions:
 
 Plain JSON is a read-only viewer for JSON, JSON Lines, and JSON with Comments on
 Windows, Android, and iOS. Files are read locally and are never edited by the
-viewer. JSON is free and JSON Lines needs full access. JSON with Comments is
-free on Android and iOS and needs full access on Windows. See
+viewer. JSON files open in full up to 20 MiB, and JSON Lines files show their
+first 50 records until you unlock full access. JSON with Comments files open in
+full up to 20 MiB on Android and iOS and need full access on Windows. See
 [Licensing](#licensing).
 
 ## Install and launch
@@ -152,7 +153,7 @@ in-app purchase through Google Play, which may show the price in your currency.
 On iOS it is a **$9.99** (US) In-App Purchase through the App Store, which may
 show the price in your currency.
 
-| | Free | Full access |
+| | Without full access | Full access |
 | --- | --- | --- |
 | `.json` | Full file, up to 20 MiB | Full file, no size limit |
 | `.jsonl`, `.ndjson` | First 50 records | Full file, no size limit |

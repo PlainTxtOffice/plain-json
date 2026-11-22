@@ -2,7 +2,7 @@
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
-  <img src="assets/icons/plain_json.svg" alt="Plain JSON icon" width="96">
+  <img src="assets/icons/icon-github-readme.svg" alt="Plain JSON icon" width="96">
 </p>
 
 <h1 align="center">Plain JSON</h1>
@@ -45,7 +45,7 @@ them, and there is no account to create and no advertising.
 
 ## Features
 
-- Open `.json` files for free, up to 20 MiB.
+- Open `.json` files up to 20 MiB.
 - Expand nested objects and arrays in a tree that shows each key, type, and
   value, loading large lists 200 entries at a time.
 - Read the original source next to the tree, including JSONC comments.
@@ -54,9 +54,9 @@ them, and there is no account to create and no advertising.
 - Search the displayed text.
 - Reload a file after changing it elsewhere; the previous document stays open
   if the new load fails.
-- Open `.jsonc` files with comments and trailing commas, free on Android and
-  iOS.
-- Preview the first 50 records of `.jsonl` and `.ndjson` files for free.
+- Open `.jsonc` files with comments and trailing commas on Android and iOS,
+  up to 20 MiB.
+- Preview the first 50 records of `.jsonl` and `.ndjson` files.
 
 Paid, on Android and iOS (released): a one-time purchase with no subscription
 adds full access. It costs $9.99 on Google Play, and Full Access costs $9.99
@@ -88,8 +88,8 @@ of those formats.
 
 | Platform | Download | Notes |
 | --- | --- | --- |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson) | Free, with an optional in-app purchase. |
-| iPhone and iPad | [App Store](https://apps.apple.com/app/id6837601261) | Free, with an optional In-App Purchase. Version 0.1.0. Requires iOS 26.0 or later. |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson) | Optional one-time in-app purchase for full access. |
+| iPhone and iPad | [App Store](https://apps.apple.com/app/id6837601261) | Optional one-time In-App Purchase for full access. Version 0.1.0. Requires iOS 26.0 or later. |
 
 ## User Manual
 

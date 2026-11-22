@@ -8,15 +8,13 @@
 <h1 align="center">Plain JSON</h1>
 
 <p align="center">
-  A read-only viewer for exploring JSON, JSONL, and JSONC files on Android,
-  iPhone, and iPad.
+  A read-only viewer for exploring JSON, JSONL, and JSONC files.
 </p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-blue" alt="License: Proprietary"></a>
   <a href="#download"><img src="https://img.shields.io/badge/platform-Android-3DDC84" alt="Platform: Android"></a>
   <a href="#download"><img src="https://img.shields.io/badge/platform-iOS-555555" alt="Platform: iOS"></a>
-  <a href="docs/USER_MANUAL.md#windows"><img src="https://img.shields.io/badge/platform-Windows-0078D4" alt="Platform: Windows"></a>
 </p>
 
 <p align="center">
@@ -103,7 +101,7 @@ Send bug reports and feature requests to
 [contact page](https://plaintxtoffice.com/contact/). You can also send them from
 the app: choose **Menu → Send feedback…** on Android, or
 **More → Send Feedback** on iPhone and iPad. See
-[Send feedback](docs/USER_MANUAL.md#send-feedback) in the user manual.
+[Feedback](docs/USER_MANUAL.md#feedback) in the user manual.
 
 ## License
 

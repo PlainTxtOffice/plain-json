@@ -97,7 +97,7 @@ formats, licensing, limits, and troubleshooting.
 ## Feedback
 
 Send bug reports and feature requests to
-[support@plaintxtoffice.com](mailto:support@plaintxtoffice.com) or through the
+[feedback@plaintxtoffice.com](mailto:feedback@plaintxtoffice.com) or through the
 [contact page](https://plaintxtoffice.com/contact/). You can also send them from
 the app: choose **Menu → Send feedback…** on Android, or
 **More → Send Feedback** on iPhone and iPad. See

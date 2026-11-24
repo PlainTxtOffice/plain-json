@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-11-22
+last_updated: 2026-11-24
 version: 6.0.0
 product_versions:
   android: "0.2.0"
@@ -429,7 +429,7 @@ unlocks the app on that platform.
 ## Feedback
 
 Send bug reports and feature requests by email to
-<support@plaintxtoffice.com> or through the contact form at
+<feedback@plaintxtoffice.com> or through the contact form at
 <https://plaintxtoffice.com/contact/>. Each app also has a command that
 prepares the email for you:
 
@@ -440,7 +440,7 @@ prepares the email for you:
 | Windows (in development) | Choose **Help → Send Feedback…**. |
 
 On Android, choose **Report a bug** or **Request a feature**. Your email app
-opens a message to <support@plaintxtoffice.com> with the app version, Android
+opens a message to <feedback@plaintxtoffice.com> with the app version, Android
 version, and device model filled in. Nothing is sent until you send it, and you
 can edit or remove anything first. If no email app is installed, the address is
 copied to the clipboard instead. If you attach a file, remove anything private
@@ -453,13 +453,14 @@ clipboard instead. This button arrives in the next Google Play update; the
 version on Google Play now does not have it.
 
 On iOS, choose **Report a Bug** or **Request a Feature**. Your email app opens a
-message to <support@plaintxtoffice.com> with the app version, build number, iOS
-version, and device model filled in, which you can edit or remove before
-sending. If no email app is set up, the address is copied to the clipboard
-instead. **Open Contact Form** opens the contact form in your browser.
+message to <feedback@plaintxtoffice.com> (<support@plaintxtoffice.com> in
+version 0.1.0) with the app version, build number, iOS version, and device model
+filled in, which you can edit or remove before sending. If no email app is set
+up, the address is copied to the clipboard instead. **Open Contact Form** opens
+the contact form in your browser.
 
 On Windows, choose **Report a Bug** or **Request a Feature**. Your email app
-opens a message to <support@plaintxtoffice.com> with the app version and
+opens a message to <feedback@plaintxtoffice.com> with the app version and
 Windows version filled in. **Open Contact Form** opens the contact form in your
 browser. Nothing is sent until you send it.
 <!-- Verified from: platform/android/app/src/main/kotlin/com/plaintxtoffice/plainjson/ui/ViewerScreen.kt; platform/android/app/src/main/kotlin/com/plaintxtoffice/plainjson/ui/HelpDialogs.kt [FeedbackDialog]; platform/android/app/src/main/kotlin/com/plaintxtoffice/plainjson/ui/Feedback.kt; platform/ios/PlainJSON/UI/ViewerScreen.swift; platform/ios/PlainJSON/UI/FeedbackView.swift; platform/ios/PlainJSON/Application/Feedback.swift; platform/windows/plain_json/ui/gui/feedback.py [add_feedback_action]; app registry dev-docs/APPS.md [Store Status: Plain JSON] -->

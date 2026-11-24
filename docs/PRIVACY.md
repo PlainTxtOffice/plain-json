@@ -42,7 +42,7 @@ offline. Uninstalling removes that marker; the purchase stays with your Google
 account.
 
 If you choose Send feedback, Report a bug and Request a feature open an email
-draft addressed to <support@plaintxtoffice.com> with the app version, Android
+draft addressed to <feedback@plaintxtoffice.com> with the app version, Android
 version and device model filled in, and Open contact form opens our contact
 page with nothing added. Nothing is sent unless you send it, and you can change
 the draft first. Your files are never included.
@@ -66,10 +66,11 @@ Apple keeps the record of it with your Apple Account, so it returns when you
 reinstall the app or use another device.
 
 If you choose Send Feedback, Report a Bug and Request a Feature open an email
-draft addressed to <support@plaintxtoffice.com> with the app version, build
-number, iOS version and device model filled in, and Open Contact Form opens our
-contact page with nothing added. Nothing is sent unless you send it, and you
-can change the draft first. Your files are never included.
+draft addressed to <feedback@plaintxtoffice.com> (<support@plaintxtoffice.com>
+in version 0.1.0) with the app version, build number, iOS version and device
+model filled in, and Open Contact Form opens our contact page with nothing
+added. Nothing is sent unless you send it, and you can change the draft first.
+Your files are never included.
 
 ## Plain JSON for Windows
 

@@ -1,6 +1,6 @@
 ---
-last_updated: 2026-11-24
-version: 6.0.0
+last_updated: 2026-11-28
+version: 6.2.0
 product_versions:
   android: "0.2.0"
   ios: "0.1.0"
@@ -17,10 +17,14 @@ files. It is for anyone who needs to look inside a data file, a log, or a
 configuration file without risking changes to it. Files are read locally and
 are never edited by the viewer.
 
-Plain JSON is available for Android and for iPhone and iPad (iOS), which have
-touch interfaces. A Windows desktop version is in development and has no
-download yet; the Windows sections of this manual describe how it works.
-<!-- Verified from: app registry dev-docs/APPS.md [Published Apps, Store Status: Plain JSON]; GitHub releases (none); platform/windows/plain_json/ui/gui/views/actions.py [show_about] -->
+Plain JSON has no version available to download at present. The Android
+version and the iPhone and iPad (iOS) version, which have touch interfaces,
+were withdrawn from Google Play and the App Store on 2026-11-28; they stay
+usable where they are already installed, and the Android and iOS sections of
+this manual describe how they work. A Windows desktop version is in
+development and has no download yet; the Windows sections of this manual
+describe how it works.
+<!-- Verified from: app registry dev-docs/APPS.md [Published Apps, Store Status: Plain JSON]; Play Console [Advanced settings, App availability, unpublished 2026-11-28]; App Store Connect [Pricing and Availability, removed from sale 2026-11-28]; GitHub releases (none); platform/windows/plain_json/ui/gui/views/actions.py [show_about] -->
 
 JSON files open in full up to 20 MiB. JSON Lines and JSON with Comments are
 paid formats in part: without full access, JSON Lines files show their first
@@ -39,18 +43,19 @@ so it cannot be installed.
 
 #### Install on Android
 
-Install Plain JSON from
-[Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson).
-It requires Android 7.0 or later. No account or initial configuration is
-required.
-<!-- Verified from: platform/android/app/build.gradle.kts [minSdk = 24]; app registry dev-docs/APPS.md [Store Status: Plain JSON] -->
+Plain JSON for Android was withdrawn from Google Play on 2026-11-28 and is no
+longer offered to new users. If you installed it before then, you can still
+find it on Google Play with the same Google account. It requires Android 7.0
+or later. No account or initial configuration is required.
+<!-- Verified from: platform/android/app/build.gradle.kts [minSdk = 24]; app registry dev-docs/APPS.md [Store Status: Plain JSON]; Play Console [Unpublish app dialog] -->
 
 #### Install on iOS
 
-Install Plain JSON for iPhone and iPad from the
-[App Store](https://apps.apple.com/app/id6837601261). Version 0.1.0 requires
-iOS 26.0 or later. No account or initial configuration is required.
-<!-- Verified from: platform/ios/PlainJSON.xcodeproj/project.pbxproj [MARKETING_VERSION, IPHONEOS_DEPLOYMENT_TARGET, TARGETED_DEVICE_FAMILY]; app registry dev-docs/APPS.md [Store Status: Plain JSON] -->
+Plain JSON for iPhone and iPad was withdrawn from the App Store on 2026-11-28
+and is no longer offered to new users. If you downloaded it before then, you
+can install it again from your App Store purchase history. Version 0.1.0
+requires iOS 26.0 or later. No account or initial configuration is required.
+<!-- Verified from: platform/ios/PlainJSON.xcodeproj/project.pbxproj [MARKETING_VERSION, IPHONEOS_DEPLOYMENT_TARGET, TARGETED_DEVICE_FAMILY]; app registry dev-docs/APPS.md [Store Status: Plain JSON]; App Store Connect Help [Manage availability for your app on the App Store] -->
 
 ## Starting the Program
 

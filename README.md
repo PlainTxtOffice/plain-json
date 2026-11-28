@@ -1,4 +1,4 @@
-<!-- last_updated: 2026-11-22 -->
+<!-- last_updated: 2026-11-28 -->
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
@@ -13,12 +13,9 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-blue" alt="License: Proprietary"></a>
-  <a href="#download"><img src="https://img.shields.io/badge/platform-Android-3DDC84" alt="Platform: Android"></a>
-  <a href="#download"><img src="https://img.shields.io/badge/platform-iOS-555555" alt="Platform: iOS"></a>
 </p>
 
 <p align="center">
-  <a href="#download">Download</a> ·
   <a href="docs/USER_MANUAL.md">User manual</a> ·
   <a href="https://plaintxtoffice.com/apps/">Website</a>
 </p>
@@ -28,11 +25,11 @@
 
 ## About
 
-**Development status:** The Android app is available on
-[Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson),
-and the iPhone and iPad app, version 0.1.0, is available on the
-[App Store](https://apps.apple.com/app/id6837601261). The Windows version is
-still in development and has no public download yet.
+**Development status:** Since 2026-11-28, Plain JSON is developed as a desktop
+app. The Windows version is still in development and has no public download
+yet. The Android app and the iPhone and iPad app were withdrawn from Google
+Play and the App Store on 2026-11-28. They stay usable where they are already
+installed and get no further updates.
 
 Plain JSON helps you inspect structured documents and line-oriented logs
 without the risk of changing them. Browse nested values as a tree alongside
@@ -56,9 +53,8 @@ them, and there is no account to create and no advertising.
   up to 20 MiB.
 - Preview the first 50 records of `.jsonl` and `.ndjson` files.
 
-Paid, on Android and iOS (released): a one-time purchase with no subscription
-adds full access. It costs $9.99 on Google Play, and Full Access costs $9.99
-(US) as an In-App Purchase on the App Store.
+Paid, in the withdrawn Android and iPhone and iPad apps: full access, a
+one-time purchase with no subscription, adds these features.
 
 - Open whole `.jsonl` and `.ndjson` files of any size.
 - Open `.json` and `.jsonc` files over 20 MiB.
@@ -81,13 +77,6 @@ of those formats.
   Windows, in development and not yet available to download.
 </p>
 <!-- rumdl-enable MD033 -->
-
-## Download
-
-| Platform | Download | Notes |
-| --- | --- | --- |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson) | Optional one-time in-app purchase for full access. |
-| iPhone and iPad | [App Store](https://apps.apple.com/app/id6837601261) | Optional one-time In-App Purchase for full access. Version 0.1.0. Requires iOS 26.0 or later. |
 
 ## User Manual
 

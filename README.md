@@ -1,4 +1,4 @@
-<!-- last_updated: 2026-11-28 -->
+<!-- last_updated: 2026-12-01 -->
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
@@ -35,7 +35,7 @@ Plain JSON helps you inspect structured documents and line-oriented logs
 without the risk of changing them. Browse nested values as a tree alongside
 the original text, and get a readable error when a file cannot be parsed.
 
-Your files stay on your device. The viewer reads them locally and never edits
+Your files stay on your computer. The viewer reads them locally and never edits
 them, and there is no account to create and no advertising.
 
 ## Features
@@ -49,21 +49,12 @@ them, and there is no account to create and no advertising.
 - Search the displayed text.
 - Reload a file after changing it elsewhere; the previous document stays open
   if the new load fails.
-- Open `.jsonc` files with comments and trailing commas on Android and iOS,
-  up to 20 MiB.
-- Preview the first 50 records of `.jsonl` and `.ndjson` files.
+- Preview the first 50 records of `.jsonl` and `.ndjson` files, and the first
+  50 lines of `.jsonc` files with comments and trailing commas.
 
-Paid, in the withdrawn Android and iPhone and iPad apps: full access, a
-one-time purchase with no subscription, adds these features.
-
-- Open whole `.jsonl` and `.ndjson` files of any size.
-- Open `.json` and `.jsonc` files over 20 MiB.
-- Jump to a record by number, filter records by text, and list the fields
-  across all records of a JSON Lines file.
-
-Paid, on Windows (in development, not yet on sale): full `.jsonl`, `.ndjson`,
-and `.jsonc` files and files over 20 MiB. Until then Windows shows a preview
-of those formats.
+Paid (in development, not yet on sale): full access, a one-time license key
+with no subscription, opens whole `.jsonl`, `.ndjson`, and `.jsonc` files and
+files over 20 MiB.
 
 ## App Screenshot
 
@@ -88,8 +79,7 @@ formats, licensing, limits, and troubleshooting.
 Send bug reports and feature requests to
 [feedback@plaintxtoffice.com](mailto:feedback@plaintxtoffice.com) or through the
 [contact page](https://plaintxtoffice.com/contact/). You can also send them from
-the app: choose **Menu → Send feedback…** on Android, or
-**More → Send Feedback** on iPhone and iPad. See
+the app: choose **Help → Send Feedback…**. See
 [Feedback](docs/USER_MANUAL.md#feedback) in the user manual.
 
 ## License

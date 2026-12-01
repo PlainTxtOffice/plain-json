@@ -16,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="#download">Download</a> ·
   <a href="docs/USER_MANUAL.md">User manual</a> ·
   <a href="https://plaintxtoffice.com/apps/">Website</a>
 </p>
@@ -25,18 +26,11 @@
 
 ## About
 
-**Development status:** Since 2026-11-28, Plain JSON is developed as a desktop
-app. The Windows version is still in development and has no public download
-yet. The Android app and the iPhone and iPad app were withdrawn from Google
-Play and the App Store on 2026-11-28. They stay usable where they are already
-installed and get no further updates.
-
 Plain JSON helps you inspect structured documents and line-oriented logs
 without the risk of changing them. Browse nested values as a tree alongside
 the original text, and get a readable error when a file cannot be parsed.
 
-Your files stay on your computer. The viewer reads them locally and never edits
-them, and there is no account to create and no advertising.
+The viewer reads files from your computer and never edits them.
 
 ## Features
 
@@ -52,7 +46,7 @@ them, and there is no account to create and no advertising.
 - Preview the first 50 records of `.jsonl` and `.ndjson` files, and the first
   50 lines of `.jsonc` files with comments and trailing commas.
 
-Paid (in development, not yet on sale): full access, a one-time license key
+Paid (planned): full access, a one-time license key
 with no subscription, opens whole `.jsonl`, `.ndjson`, and `.jsonc` files and
 files over 20 MiB.
 
@@ -65,9 +59,13 @@ files over 20 MiB.
   </a>
 </p>
 <p align="center">
-  Windows, in development and not yet available to download.
+  Windows
 </p>
 <!-- rumdl-enable MD033 -->
+
+## Download
+
+Plain JSON is in development and has no public download yet.
 
 ## User Manual
 

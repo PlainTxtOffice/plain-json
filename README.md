@@ -1,4 +1,4 @@
-<!-- last_updated: 2026-12-01 -->
+<!-- last_updated: 2026-12-03 -->
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
@@ -30,7 +30,7 @@ Plain JSON helps you inspect structured documents and line-oriented logs
 without the risk of changing them. Browse nested values as a tree alongside
 the original text, and get a readable error when a file cannot be parsed.
 
-The viewer reads files from your computer and never edits them.
+The viewer reads files on your device and never edits them.
 
 ## Features
 
@@ -43,12 +43,17 @@ The viewer reads files from your computer and never edits them.
 - Search the displayed text.
 - Reload a file after changing it elsewhere; the previous document stays open
   if the new load fails.
-- Preview the first 50 records of `.jsonl` and `.ndjson` files, and the first
-  50 lines of `.jsonc` files with comments and trailing commas.
+- Preview the first 50 records of `.jsonl` and `.ndjson` files.
+- Open `.jsonc` files with comments and trailing commas: in full on iPhone,
+  iPad, and Android, and the first 50 lines on Windows.
+- On iPhone, iPad, and Android, go to a JSON Lines record by its number, filter
+  the records by text, and list each top-level field with how many records
+  have it and its types.
 
-Paid (planned): full access, a one-time license key
-with no subscription, opens whole `.jsonl`, `.ndjson`, and `.jsonc` files and
-files over 20 MiB.
+Paid: full access opens whole `.jsonl` and `.ndjson` files and files over
+20 MiB, and on Windows whole `.jsonc` files. It is a one-time purchase with no
+subscription: an In-App Purchase on iPhone and iPad, a purchase through Google
+Play on Android, and a license key on Windows (planned).
 
 ## App Screenshot
 
@@ -65,7 +70,10 @@ files over 20 MiB.
 
 ## Download
 
-Plain JSON is in development and has no public download yet.
+| Platform | Download | Notes |
+| --- | --- | --- |
+| iPhone and iPad | [App Store](https://apps.apple.com/app/id6837601261) | Requires iOS 26 or later. Full access is an In-App Purchase. |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson) | Requires Android 7.0 or later. Full access is a one-time purchase through Google Play. |
 
 ## User Manual
 
@@ -77,7 +85,8 @@ formats, licensing, limits, and troubleshooting.
 Send bug reports and feature requests to
 [feedback@plaintxtoffice.com](mailto:feedback@plaintxtoffice.com) or through the
 [contact page](https://plaintxtoffice.com/contact/). You can also send them from
-the app: choose **Help → Send Feedback…**. See
+the app: choose **Help → Send Feedback…** on Windows, **Send Feedback** in the
+**More** menu on iPhone and iPad, or **Menu → Send feedback…** on Android. See
 [Feedback](docs/USER_MANUAL.md#feedback) in the user manual.
 
 ## License

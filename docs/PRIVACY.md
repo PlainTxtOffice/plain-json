@@ -1,16 +1,16 @@
 # Plain JSON privacy policy — publication draft
 
 <!-- Covers the Android, iOS and Windows apps. Add macOS behavior when that
-port exists. The iOS app is not yet on sale; publish its section with it. -->
+port exists. -->
 
-Updated November 21, 2026.
+Updated December 2, 2026.
 
 ## On your device
 
 Plain JSON reads only the files you open and displays them on your device. It
-never edits them, keeps no copies and keeps no list of them. Your files are not
-sent to Plain Text Office. Plain JSON has no accounts, advertising or
-analytics.
+never edits them, makes no copies of its own and keeps no list of them. Your
+files are not sent to Plain Text Office. Plain JSON has no accounts, advertising
+or analytics.
 
 ## Files and copying
 
@@ -20,9 +20,9 @@ policies.
 
 ## Removing data
 
-Plain JSON holds none of your files, so there is nothing of yours to delete
-inside it. Deleting the app removes the small amount of data it keeps, described
-below. The files you opened stay where they are.
+Plain JSON holds none of your files, apart from the copies iOS keeps of files
+other apps send to it, described below. Deleting the app removes those copies
+and the small amount of data it keeps. The files you opened stay where they are.
 
 ## Plain JSON for Android
 
@@ -56,8 +56,9 @@ crash and performance information.
 
 Plain JSON for iPhone and iPad reads a file when you pick it with Open or open
 it in Plain JSON from another app. It asks for no permissions, makes no network
-connections of its own and saves no data of its own, so nothing of yours is in
-its share of a device backup.
+connections of its own and saves no data of its own. When another app sends a
+file to Plain JSON, such as from Mail or AirDrop, iOS keeps a copy in the app's
+private storage, which a device backup can include.
 
 Full access is a one-time purchase, not a subscription, sold through the App
 Store under Apple's terms. Plain Text Office does not receive your payment

@@ -49,6 +49,11 @@ The viewer reads files on your device and never edits them.
 - On iPhone, iPad, and Android, go to a JSON Lines record by its number, filter
   the records by text, and list each top-level field with how many records
   have it and its types.
+- On iPhone and iPad (version 1.1.0), show the selected value indented or on
+  one line, and share a formatted copy of a file.
+- On iPhone and iPad (version 1.1.0), check a file for errors and warnings and
+  see each problem's place in the source. A file with errors opens as text
+  with its problems listed.
 
 Paid: full access opens whole `.jsonl` and `.ndjson` files and files over
 20 MiB, and on Windows whole `.jsonc` files. It is a one-time purchase with no

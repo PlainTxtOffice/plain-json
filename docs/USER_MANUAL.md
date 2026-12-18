@@ -1,10 +1,10 @@
 ---
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 version: 7.1.0
 product_versions:
   android: "1.2.0"
   ios: "1.2.0"
-  windows: "0.2.0"
+  windows: "0.3.0"
 generated_from: "dev-docs/specs/USER_MANUAL_SPEC.instructions.md"
 ---
 
@@ -25,8 +25,8 @@ interfaces, and a Windows desktop app.
 - The Windows app is on the Microsoft Store, with full access, and is also a
   signed installer on GitHub, with the standard features.
 
-This manual describes iOS 1.2.0, Android 1.2.0, and Windows 0.2.0.
-<!-- Verified from: public App Store page apps.apple.com/us/app/plain-json/id6837601261 [Version 1.2.0, checked 2026-12-17 by the PlainJSON session]; public Google Play page play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson [Version 1.2.0, checked 2026-12-17 by the PlainJSON session]; public Microsoft Store page apps.microsoft.com/detail/9PC1SWFKVB5K [Version 0.2.0, checked 2026-12-17 by the PlainJSON session]; platform/ios/PlainJSON.xcodeproj/project.pbxproj [MARKETING_VERSION, TARGETED_DEVICE_FAMILY]; platform/android/app/build.gradle.kts [applicationId, versionName]; GitHub release windows-v0.2.0; platform/windows/pyproject.toml [version]; platform/windows/plain_json/application/edition.py -->
+This manual describes iOS 1.2.0, Android 1.2.0, and the Windows desktop app.
+<!-- Verified from: public App Store page apps.apple.com/us/app/plain-json/id6837601261 [Version 1.2.0, checked 2026-12-17 by the PlainJSON session]; public Google Play page play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson [Version 1.2.0, checked 2026-12-17 by the PlainJSON session]; public Microsoft Store page apps.microsoft.com/detail/9PC1SWFKVB5K; platform/ios/PlainJSON.xcodeproj/project.pbxproj [MARKETING_VERSION, TARGETED_DEVICE_FAMILY]; platform/android/app/build.gradle.kts [applicationId, versionName]; github.com/PlainTxtOffice/plain-json/releases/latest; platform/windows/pyproject.toml [version]; platform/windows/plain_json/application/edition.py -->
 
 JSON files open in full up to 20 MiB. Other formats are paid in part: without
 full access, JSON Lines files show their first 50 records, and on Windows JSON
@@ -214,6 +214,16 @@ window.
 
 The tree shows the document. If the file cannot be read, the message line
 explains why, and any document that was already open stays visible.
+
+On Windows, you can also right-click a file in File Explorer and choose
+**Open with → PlainJSON**. If PlainJSON isn't listed, select **Choose another
+app** and look for **PlainJSON**. Choose **Just once** to keep your current
+default app or **Always** to use PlainJSON for that file type.
+
+If PlainJSON is already open, drag one file from File Explorer onto the
+window. The file stays in its original folder. Wait for the current file to
+finish opening before you drop another one.
+<!-- Verified from: platform/windows/plain_json/ui/gui/views/window.py [dropped_file, dragEnterEvent, dropEvent]; platform/windows/plain_json/ui/gui/views/help.py [_GUIDE_START]; platform/windows/dev-docs/packaging/advanced_installer/plain-json.aip [OpenWith]; platform/windows/scripts/msix/build_msix.ps1 [windows.fileTypeAssociation] -->
 
 On iOS and Android, **Open Sample** on the first screen, and on iOS also in
 the **More** menu, opens a bundled example of each format: **Inventory (JSON)**,

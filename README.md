@@ -1,4 +1,4 @@
-<!-- last_updated: 2026-12-17 -->
+<!-- last_updated: 2026-12-18 -->
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
@@ -44,6 +44,8 @@ The viewer reads files on your device and never edits them.
 - The path of the selected entry, with copies of the path or its JSON value
 - Numbers kept exactly as written, including large integers and long decimals
 - Search of the displayed text
+- On Windows, opening a file from File Explorer's **Open with** menu or by
+  dragging one file onto the PlainJSON window
 - Reloading of a file changed elsewhere, keeping the previous document open if
   the new load fails
 - A preview of the first 50 records of `.jsonl` and `.ndjson` files
@@ -85,8 +87,8 @@ JSONC files.
 | --- | --- | --- |
 | iPhone and iPad | [App Store](https://apps.apple.com/app/id6837601261) | Requires iOS 26 or later. Full access is an In-App Purchase. |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjson) | Requires Android 7.0 or later. Full access is a one-time purchase through Google Play. |
-| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9PC1SWFKVB5K) | Version 0.2.0, with full access. A one-time purchase, with automatic updates. |
-| Windows | [Installer on GitHub](https://github.com/PlainTxtOffice/plain-json/releases/latest) | Version 0.2.0. Requires 64-bit Windows 10 version 1809 or later, or Windows 11. Signed installer with the standard features. |
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9PC1SWFKVB5K) | Full access with a one-time purchase and automatic updates. |
+| Windows | [Installer on GitHub](https://github.com/PlainTxtOffice/plain-json/releases/latest) | Requires 64-bit Windows 10 version 1809 or later, or Windows 11. Signed installer with the standard features. |
 
 ## User Manual
 
